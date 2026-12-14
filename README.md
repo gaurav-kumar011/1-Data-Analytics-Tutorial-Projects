@@ -18,37 +18,56 @@ During this programme I undertook a range of tasks including data cleansing, ana
 ->Technologies & Tools
 
 Database – MySQL
+
 Spreadsheet – Microsoft Excel
+
 Visualisation tools – Tableau and Power BI
+
 Programming – Python
+
 Python modules – Pandas, Numpy, Matplotlib, Seaborn, BeautifulSoup and Requests
+
 Other – Data cleaning and analysis, web scraping, API Integration and automation.
 
 ->Projects
 
-SQL | Data Cleaning, Exploratory Data Analysis |
-Excel | Full Excel Project |
-Tableau | Beginner Tableau Project |
-Power BI | Power BI Guided Project |
-Python | BMI Calculator, Automated File Sorter |
-Web Scraping & APIs | Wikipedia Scraping, Amazon Web Scraping, Crypto Website API Automation |
+SQL | Data Cleaning, Exploratory Data Analysis 
+
+Excel | Full Excel Project 
+Tableau | Beginner Tableau Project 
+
+Power BI | Power BI Guided Project 
+
+Python | BMI Calculator, Automated File Sorter 
+
+Web Scraping & APIs | Wikipedia Scraping, Amazon Web Scraping, Crypto Website API Automation 
 
 ->Repository Structure
 
 01-SQL-Projects
+
 02-Excel-Projects
+
 03-Tableau-Projects
+
 04-Power-BI-Projects
+
 05-Python-Projects
+
 06-Web-Scraping
 
 ->Key Learnings
 
 - Cleaning and preparing datasets using SQL and Excel.
+ 
 - Performing exploratory data analysis.
+  
 - Building interactive dashboards and visualizations.
+ 
 - Using Python for data analysis and automation.
+ 
 - Extracting data from real-world websites.
+ 
 - Collecting data through APIs and automating data retrieval
 
 ->About This Repository
