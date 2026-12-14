@@ -35,11 +35,14 @@ Other – Data cleaning and analysis, web scraping, API Integration and automati
 SQL | Data Cleaning, Exploratory Data Analysis 
 
 Excel | Full Excel Project 
+
 Tableau | Beginner Tableau Project 
 
 Power BI | Power BI Guided Project 
 
 Python | BMI Calculator, Automated File Sorter 
+
+Pandas Projects | Data Cleaning Exploratory Data Analysis (EDA) 
 
 Web Scraping & APIs | Wikipedia Scraping, Amazon Web Scraping, Crypto Website API Automation 
 
