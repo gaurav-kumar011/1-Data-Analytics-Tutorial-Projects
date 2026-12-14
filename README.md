@@ -29,6 +29,7 @@ Python modules – Pandas, Numpy, Matplotlib, Seaborn, BeautifulSoup and Request
 
 Other – Data cleaning and analysis, web scraping, API Integration and automation.
 
+
 ->Projects
 
 SQL | Data Cleaning, Exploratory Data Analysis 
@@ -41,6 +42,7 @@ Power BI | Power BI Guided Project
 Python | BMI Calculator, Automated File Sorter 
 
 Web Scraping & APIs | Wikipedia Scraping, Amazon Web Scraping, Crypto Website API Automation 
+
 
 ->Repository Structure
 
@@ -56,6 +58,7 @@ Web Scraping & APIs | Wikipedia Scraping, Amazon Web Scraping, Crypto Website AP
 
 06-Web-Scraping
 
+
 ->Key Learnings
 
 - Cleaning and preparing datasets using SQL and Excel.
@@ -69,6 +72,7 @@ Web Scraping & APIs | Wikipedia Scraping, Amazon Web Scraping, Crypto Website AP
 - Extracting data from real-world websites.
  
 - Collecting data through APIs and automating data retrieval
+
 
 ->About This Repository
 
