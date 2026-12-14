@@ -15,12 +15,12 @@ This folder contains Python projects completed as part of Alex The Analyst's Dat
 => Pandas Projects
 
 01. Pandas Data Cleaning
-Skills: Pandas, Data Cleaning, Data Preprocessing, Data Manipulation.
-Focus: Data cleaning and pre-processing using Python's Pandas library.
+- Skills: Pandas, Data Cleaning, Data Preprocessing, Data Manipulation.
+- Focus: Data cleaning and pre-processing using Python's Pandas library.
 
 02. Pandas Exploratory Data Analysis (EDA)
-Skills: Pandas, EDA, Data Exploration, Data Analysis.
-Focus: Exploring and analysing datasets using Pandas to identify patterns, trends, and insights.
+- Skills: Pandas, EDA, Data Exploration, Data Analysis.
+- Focus: Exploring and analysing datasets using Pandas to identify patterns, trends, and insights.
 
 => Skills & Concepts
 - Python Programming
